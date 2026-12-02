@@ -1,7 +1,4 @@
 export function process(input: string): string {
-  // Placeholder: number of lines in the input.
-
-  
 const numbers: number[] = input
   .split(/\r?\n/)
   .map(Number)
@@ -20,7 +17,6 @@ const numbers: number[] = input
         nums.set(numbers[x], (nums.get(numbers[x])+1));
     }
   }
-
     const sorted = Array.from(nums).sort((a, b) => b[1] - a[1]);
     const sortedNums = new Map(sorted)
 
